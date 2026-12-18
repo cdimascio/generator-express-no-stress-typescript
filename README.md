@@ -3,6 +3,34 @@
 ![](https://img.shields.io/badge/status-stable-green.svg) ![](https://img.shields.io/npm/v/generator-express-no-stress-typescript.svg) [![Codacy Badge](https://api.codacy.com/project/badge/Grade/21e362094c5a4c0da4841fc172cee95d)](https://www.codacy.com/app/cdimascio/generator-express-no-stress-typescript?utm_source=github.com&utm_medium=referral&utm_content=cdimascio/generator-express-no-stress-typescript&utm_campaign=Badge_Grade) [![](https://img.shields.io/gitter/room/cdimascio-oss/community?color=%23eb205a)](https://gitter.im/cdimascio-oss/community) <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-10-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END --> ![](https://img.shields.io/badge/license-MIT-blue.svg)
+
+## Starting a new project?
+
+Use [Express No Stress v12](https://github.com/cdimascio/generator-express-no-stress) for both **TypeScript and JavaScript**. Both commands below use the same prompts and templates. Press Enter at the language prompt for **TypeScript** (the default), or select **JavaScript**.
+
+Choose one of these options to create `myapp`.
+
+**npm create**
+
+```sh
+npm create express-no-stress@latest myapp
+```
+
+**Yeoman**
+
+```sh
+npm install -g yo@8 generator-express-no-stress@12
+yo express-no-stress myapp
+```
+
+See the [v12 quick start](https://github.com/cdimascio/generator-express-no-stress#quick-start) for Node.js requirements and instructions to run your app.
+
+---
+
+## Using the original TypeScript generator
+
+The guide below covers `generator-express-no-stress-typescript`.
+
 Create awesome [Express.js](http://www.expressjs.com) applications with best of breed tech including [Typescript](https://www.typescriptlang.org/), structured logging with [Pino](https://github.com/pinojs/pino), API validation and interactive documentation via an [OpenAPI 3](https://swagger.io/specification/) or [Swagger 2](https://swagger.io/specification/v2/) spec, environment based config with [dotenv](https://github.com/motdotla/dotenv).
 
 <p align="center">
